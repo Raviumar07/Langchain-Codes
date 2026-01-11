@@ -1,0 +1,19 @@
+Company Name: AlphaTech Solutions
+
+AlphaTech Solutions was founded in 2018 and focuses on AI-driven automation tools.
+The company provides RPA solutions for healthcare and finance industries.
+
+Key Products:
+- AutoClaim Bot: Automates insurance claim processing.
+- DataSense: Provides analytics dashboards using machine learning.
+- ChatAssist: AI chatbot for customer support.
+
+Headquarters: Bangalore, India
+Total Employees: 120
+
+Recent Updates:
+In 2024, AlphaTech launched a GenAI-based document summarization tool.
+The company plans to expand to Europe by 2026.
+
+Tech Stack:
+Python, FastAPI, PostgreSQL, LangChain, OpenAI, Docker
